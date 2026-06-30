@@ -1,0 +1,26 @@
+{
+    "workbench.colorTheme": "Min Dark",
+    "files.autoSave": "afterDelay",
+    "editor.wordWrap": "on",
+    "workbench.iconTheme": "symbols",
+    "git.autofetch": true,
+    "symbols.hidesExplorerArrows": false,
+    "editor.fontFamily": "JetBrains Mono", // Precisa baixar a fonte
+    "editor.fontSize": 14,
+    "editor.lineHeight": 1.8,
+    "editor.rulers": [
+        80,
+        110
+    ], // BreakPoint de até onde vai a linha de codigo
+    "workbench.startupEditor": "newUntitledFile", // Não abre o welcome
+    "editor.renderLineHighlight": "gutter", // mostra nos numeros qual linha estou
+    "editor.fontLigatures": true, // Liga os simbolos => MUITO BOMMMM
+    "workbench.editor.labelFormat": "short", // LOCALIZAÇÃO DO ARQUIVO SÓ QUAL E ONDE
+    "explorer.compactFolders": false, // Deixar false SEMPRE: Se tiver uma pasta dentro da outra ele alinha
+    "editor.semanticHighlighting.enabled": false, // PINTA as cores dependendo do tipo
+    // "workbench.activityBar.location": "hidden", // Esconde menu Lateral ESQUERDO
+    "editor.minimap.enabled": true, // Tira o minimap da direita do VScode
+    "workbench.statusBar.visible": false, // Tira o status debaixo do menu onde fica o script
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2
+}
